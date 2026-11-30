@@ -2,6 +2,8 @@
 
 # RADHIMAA
 
+Inspired by Gireesh Kumar Reddy.
+
 ### A Story That Echoes
 
 A cinematic Tamil music experience presented by Zyberlane.
@@ -72,7 +74,6 @@ through this showcase.
 
 ## Rights & Attribution
 
-- Original creative work: Gireesh Kumar Reddy, credited.
 - Media rights: full rights to the media used on the site (music, performance, artwork and footage) have been acquired by the site owner, Zyberlane. This is stated in the site's Credits, Terms and Privacy pages.
 - Presentation and management: Zyberlane.
 
