@@ -29,7 +29,7 @@ field, ending on a closing Radhimaa composition.
 |---|---|
 | Project | Radhimaa |
 | Category | Cinematic music experience |
-| Type | Presented project, recreation |
+| Type | Presented project, concept recreation |
 | Presented by | Zyberlane |
 | Status | Live |
 | Source Code | Private |
